@@ -1,0 +1,140 @@
+.app-container {
+  background-color: var(--white);
+  min-height: 100vh;
+}
+
+.news-ticker-bar {
+  background: var(--emerald-dark);
+  color: white;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  border-bottom: 2px solid var(--gold);
+  position: sticky;
+  top: 90px;
+  z-index: 900;
+}
+
+.ticker-label {
+  background: var(--gold);
+  color: var(--emerald-dark);
+  padding: 4px 15px;
+  margin-right: 20px;
+  position: relative;
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+.ticker-content {
+  flex: 1;
+}
+
+.luxury-pattern {
+  background-image: url('https://www.transparenttextures.com/patterns/arabesque.png');
+  background-size: 400px;
+}
+
+/* Sticky CTAs */
+.sticky-actions {
+  position: fixed;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 1.5rem;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 1rem 2rem;
+  border-radius: 100px;
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(197, 160, 89, 0.3);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.sticky-btn {
+  white-space: nowrap;
+  padding: 0.8rem 1.8rem;
+  font-size: 0.85rem;
+  border-radius: 50px;
+}
+
+.login-trigger {
+  background: rgba(1, 98, 54, 0.05);
+  color: var(--emerald);
+  border: 1px solid var(--emerald);
+}
+
+@media (max-width: 768px) {
+  .news-ticker-bar {
+    top: 70px;
+    font-size: 0.75rem;
+  }
+
+  .ticker-label {
+    padding: 2px 8px;
+    margin-right: 10px;
+  }
+
+  .sticky-actions {
+    bottom: 1.5rem;
+    width: 95%;
+    gap: 0.5rem;
+    padding: 0.8rem;
+    justify-content: space-around;
+  }
+
+  .sticky-btn {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.7rem;
+  }
+}
+
+/* Section Colors & Transitions - Optimized for Connection */
+.section-mission {
+  background: var(--white);
+}
+
+.section-info {
+  background: var(--cream);
+}
+
+.section-history-ml {
+  background: var(--white);
+  border-top: 1px solid var(--gold-glass);
+}
+
+.section-leadership {
+  background: var(--cream);
+}
+
+.section-academic {
+  background: var(--white);
+  border-top: 1px solid var(--gold-glass);
+}
+
+.section-wings {
+  background: var(--cream);
+}
+
+.section-timeline {
+  background: var(--white);
+}
+
+.section-archive {
+  background: var(--cream);
+}
+
+.section-expo {
+  background: linear-gradient(135deg, var(--emerald-dark), var(--emerald));
+  color: white;
+}
+
+.section-app {
+  background: var(--white);
+}
+
+.section-community {
+  background: var(--cream);
+}

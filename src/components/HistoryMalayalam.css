@@ -1,0 +1,97 @@
+.malayalam-history-wrap {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.malayalam-text {
+    font-family: 'Inter', sans-serif;
+    /* You might need a specific Malayalam font, but Inter supports Unicode */
+    line-height: 2;
+}
+
+.main-intro {
+    font-size: 1.4rem;
+    color: var(--emerald-dark);
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto 4rem;
+    font-weight: 500;
+}
+
+.history-analysis-content {
+    background: white;
+    padding: 5rem;
+    border-radius: 30px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.analysis-grid-ml {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 5rem;
+}
+
+.analysis-item-ml {
+    padding: 2.5rem;
+    background: var(--cream);
+    border-radius: 20px;
+    border-left: 5px solid var(--gold);
+    transition: var(--transition);
+}
+
+.analysis-item-ml:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-luxury);
+}
+
+.ml-icon {
+    color: var(--emerald);
+    width: 40px;
+    height: 40px;
+    margin-bottom: 1.5rem;
+}
+
+.analysis-item-ml h4 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: var(--emerald-dark);
+}
+
+.analysis-item-ml p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.analysis-conclusion-ml {
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 4rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.analysis-conclusion-ml h3 {
+    font-size: 2rem;
+    color: var(--emerald);
+    margin-bottom: 1.5rem;
+}
+
+.analysis-conclusion-ml p {
+    font-size: 1.1rem;
+    color: var(--text-main);
+}
+
+@media (max-width: 768px) {
+    .history-analysis-content {
+        padding: 2rem;
+    }
+
+    .main-intro {
+        font-size: 1.1rem;
+    }
+
+    .analysis-grid-ml {
+        gap: 1.5rem;
+    }
+}

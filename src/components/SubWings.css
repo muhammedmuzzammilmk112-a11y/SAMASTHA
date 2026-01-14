@@ -1,0 +1,93 @@
+.subwings-container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.wings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+    margin-top: 4rem;
+}
+
+.wing-card {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background: white;
+    min-height: 400px;
+}
+
+.wing-icon-box {
+    width: 70px;
+    height: 70px;
+    background: var(--emerald);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 75, 35, 0.15);
+}
+
+.wing-full-name {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+
+.wing-card h3 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: var(--emerald);
+}
+
+.wing-card p {
+    color: var(--text-muted);
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+.wing-leader-info {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+.leader-avatar {
+    width: 45px;
+    height: 45px;
+    background: var(--gold-glass);
+    color: var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.leader-name {
+    font-weight: 700;
+    color: var(--emerald);
+    font-size: 0.95rem;
+}
+
+.leader-role {
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #999;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    .wing-card {
+        min-height: auto;
+    }
+}

@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&display=swap');
+
+:root {
+  --emerald: #004B23;
+  --emerald-dark: #00361a;
+  --emerald-glass: rgba(0, 75, 35, 0.9);
+  --gold: #D4AF37;
+  --gold-light: #f1d575;
+  --gold-glass: rgba(212, 175, 55, 0.1);
+  --white: #F2F2F2;
+  --cream: #fdfbf7;
+  --text-main: #1a1a1a;
+  --text-muted: #666;
+  --transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  --shadow-luxury: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme='dark'] {
+  --white: #0a110d;
+  --cream: #050d08;
+  --text-main: #f2f2f2;
+  --text-muted: #aaa;
+  --emerald: #00a844;
+  --gold: #f1d575;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--white);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: background-color 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--emerald);
+  color: var(--gold);
+}
+
+/* Custom Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--white);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, var(--emerald), var(--gold));
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--emerald-dark);
+}
+
+h1,
+h2,
+h3,
+h4,
+.serif {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+section {
+  padding: 120px 5%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Fluid Connecting Theme */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  background: var(--gold);
+  z-index: 1100;
+  transform-origin: 0%;
+}
+
+.section-connector {
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  z-index: 5;
+}
+
+.fluid-bg-blob {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.03) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 5rem;
+}
+
+.section-header h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 1.5rem;
+  color: var(--emerald);
+}
+
+.section-header p {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+}
+
+.luxury-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  padding: 2.5rem;
+  box-shadow: var(--shadow-luxury);
+  transition: var(--transition);
+}
+
+[data-theme='dark'] .luxury-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(212, 175, 55, 0.2);
+}
+
+.luxury-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--gold);
+  box-shadow: 0 30px 60px rgba(0, 75, 35, 0.12);
+}
+
+.btn-primary {
+  background: var(--emerald);
+  color: white;
+  border: none;
+  padding: 1.2rem 2.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.btn-primary:hover {
+  background: var(--emerald-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 75, 35, 0.2);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  color: var(--emerald-dark);
+  border: none;
+  padding: 1.2rem 2.5rem;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 0.9rem;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+}
+
+/* Background Pattern Overlay */
+.pattern-bg {
+  mask-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+  opacity: 0.05;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 1.5rem;
+  }
+}
